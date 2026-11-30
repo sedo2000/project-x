@@ -34,7 +34,7 @@ Requirements: Node.js 20+ and pnpm 10+.
 
 1. Copy `.env.example` to `.env.local` and fill in server-side credentials.
 2. Install dependencies with `pnpm install`.
-3. Start the web workspace with `pnpm dev` once the web app workspace is added.
+3. Start the web dashboard with `pnpm dev`.
 
 Never commit real API keys, Telegram bot tokens or Supabase service-role credentials.
 
